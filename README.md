@@ -3,7 +3,7 @@
 A website you deploy in one click and then grow with [collie](https://collies.sh): you write business goals, AI agents
 plan and build them as pull requests with Vercel previews, and you decide and merge.
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fcollies-ai%2Fcollie-nextjs-starter)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fpoimo-ai%2Fpoimo-nextjs-starter)
 
 ## Start from collie
 
